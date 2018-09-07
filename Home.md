@@ -672,7 +672,25 @@ Precondition and/or expected behaviour may not always be required if the test is
 Sometimes a class may contain a large amount of methods, that at the same time require several tests for each method. In this case, it's recommendable to split up the test class into multiple ones. For example, if the DataManager contains a lot of methods we may want to divide it into DataManagerSignInTest, DataManagerLoadUsersTest, etc. Generally you will be able to see what tests belong together because they have common test fixtures.
 
 
+# 3. Pull request convention 
+## 3.1 Approval
+*  Need at least **2** approvals for merging. (Should be 1 project teammate unless you are developing alone).   
+*  If you add some tasks, it should be your responsibility to follow up on them.   
+*  When you create a pull request already but you have new changes that are not related to fixing any comments or any tasks. You should notify the team or create a new pull request.  
 
+# 4. QA process
+### 4.1 The result does not reach the DoD . 
+* The story will be pulled back to TODO with the test results in the comments .     
+### 4.2 There is a bug that is not defined in the DoD . 
+* QA is the person to considerate.
+* The story will be considered DONE and the QA should create a new "Bug" ticket in the sprint . 
+* If it be major issue, QA will pull story back to TODO.  
+### 4.3 There is something that is not defined in the DoD but it is not a bug (something that the team agrees that should be  implemented to improve the quality)
+* A new "Story" should be created and given points.  
+### 4.4 There is something that cannot be tested yet due to 3rd parties.
+* The app should be testable before moving to In QA. Ex. If the API is not ready, you should to wait for it before moving the story to In QA.  
+* You can also consider splitting the story into testable stories.
+### 4.5 Every story has to implement UnitTest as a default DoD. Except for projects that cannot add the tests and need to be refactored first.
 
 
 
