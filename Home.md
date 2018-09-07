@@ -489,7 +489,7 @@ public Observable<Location> syncLocations() {
 ## 2.3 Kotlin style rules
 Almost of Kotlin guidelines are the same as Java guidelines **except** following:
 
-### 2.3.1 Fields definition and naming //TODO Changes
+### 2.3.1 Fields definition and naming 
 Fields should be defined at the top of the file and they should follow the naming rules listed below. 
 
 * Private, non-static field names **no need** to start with **`m`**.
@@ -606,7 +606,7 @@ Template: **`featureName_viewName_viewType`**.
 | `Button`    | `coupon_redeem_button`            |
 | `Menu`      | `home_aboutUs_menu`               |
 
-**2.5.2.2 Resources ID in Kotlin** //TODO changes
+**2.5.2.2 Resources ID in Kotlin** 
 
 Resource IDs are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). The IDs should generally start with the **feature's name**, followed by a **view own name** and end with full name of the **view type**.  
 Optional : Define same as Java
@@ -643,7 +643,7 @@ String names start with a prefix that identifies the section they belong to. For
 
 Unless the rest of resources, style names are written in **UpperCamelCase**. 
 
-**2.5.2.5 colors** //TODO ADDED  
+**2.5.2.5 colors**   
 
 Use web service for naming them .   
 http://chir.ag/projects/name-that-color/  
