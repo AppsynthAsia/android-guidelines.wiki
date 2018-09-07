@@ -1,5 +1,15 @@
+
 # READ ME 
 most of our conventions in this site come from [ribot/android-guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md) but some parts of them are different. To make it easy to read all conventions in one site (no need to swap between 2 sites), I put the some parts of them in here but if you want to see the original site you can walk through in this [link](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md).
+
+## Changed log (7 Sept 2018)
+### Updated
+* 2.3.1 Fields definition and naming
+* 2.5.2.2 Resources ID in Kotlin 
+### Added
+* 2.5.2.5 colors
+* 3. Pull request convention 
+* 4. QA process
 
 # 1. Project guidelines
 ## 1.1 Project structure
