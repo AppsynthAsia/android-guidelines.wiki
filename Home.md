@@ -8,8 +8,8 @@ most of our conventions in this site come from [ribot/android-guidelines](https:
 * 2.5.2.2 Resources ID in Kotlin 
 ### Added
 * 2.5.2.5 colors
-* 3. Pull request convention 
-* 4. QA process
+* 3.Pull request convention 
+* 4.QA process
 
 # 1. Project guidelines
 ## 1.1 Project structure
