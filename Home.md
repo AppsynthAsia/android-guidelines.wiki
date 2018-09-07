@@ -488,27 +488,29 @@ public Observable<Location> syncLocations() {
 ## 2.3 Kotlin style rules
 Almost of Kotlin guidelines are the same as Java guidelines **except** following:
 
-### 2.3.1 Fields definition and naming
-Fields should be defined at the top of the file and they should follow the naming rules listed below.
+### 2.3.1 Fields definition and naming //TODO Changes
+Fields should be defined at the top of the file and they should follow the naming rules listed below. 
 
 * Private, non-static field names **no need** to start with **`m`**.
 * Private, static field names **no need** to start with **`s`**.
 * Other fields start with a lower case letter.
-* Static final fields (`const`) are ALL_CAPS_WITH_UNDERSCORES.
+* Static final fields (`const`) are ALL_CAPS_WITH_UNDERSCORES and define **top of the file outside of class** (File level) Or define **in companion object** (static class)
 
 ```Kotlin
+const val NAME_HEADLINE_LINK = "headlineLink"
+private const val RELATION_SELF = "self"
+
 open class MyClass {
-    val SOME_CONSTANT_IN_CLASS = 42
     var publicField: Int = 0                //public by default
     private var myClass: MyClass? = null
     private val member: Int = 0
-    internal val moduleLevel = 0
     protected var protectedMember: Int = 0
 
     companion object {
         const val SOME_CONSTANT = 42       
     }
 }
+
 ```
 ### 2.3.2 Getters and Setters
 In Kotlin we **don't need** to create getters and setters method for property. It already has syntax for declaring a property is
@@ -603,11 +605,13 @@ Template: **`featureName_viewName_viewType`**.
 | `Button`    | `coupon_redeem_button`            |
 | `Menu`      | `home_aboutUs_menu`               |
 
-**2.5.2.2 Resources ID in Kotlin**
+**2.5.2.2 Resources ID in Kotlin** //TODO changes
 
-Resource IDs are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). The IDs should generally start with the **feature's name**, followed by a **view own name** and end with full name of the **view type**.
+Resource IDs are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). The IDs should generally start with the **feature's name**, followed by a **view own name** and end with full name of the **view type**.  
+Optional : Define same as Java
 
-Template: **`featureNameViewNameViewType`**:
+Template: **`featureNameViewNameViewType`**.  
+Template: **`featureName_viewName_viewType`**.
 
 | Element     | Example                         |
 |-------------|---------------------------------|
@@ -615,6 +619,13 @@ Template: **`featureNameViewNameViewType`**:
 | `ImageView` | `loginAppLogoImageView`         |
 | `Button`    | `couponRedeemButton`            |
 | `Menu`      | `homeAboutUsMenu`               |
+
+| Element     | Example                           |
+|-------------|-----------------------------------|
+| `TextView`  | `register_wellcomeTitle_textView` |
+| `ImageView` | `login_appLogo_imageView`         |
+| `Button`    | `coupon_redeem_button`            |
+| `Menu`      | `home_aboutUs_menu`               |
 
 **2.5.2.3 Strings**
 
@@ -625,11 +636,20 @@ String names start with a prefix that identifies the section they belong to. For
 | `error_ `  | An error message                     |
 | `msg_ `    | A regular information message        |
 | `title_ `  | A title, i.e. a dialog title         |
-| `action_ ` | An action such as "Save" or "Create" |
+| `action_ ` | An action such as "Save" or "Create" | 
 
 **2.5.2.4 Styles and Themes**
 
-Unless the rest of resources, style names are written in **UpperCamelCase**.
+Unless the rest of resources, style names are written in **UpperCamelCase**. 
+
+**2.5.2.5 colors** //TODO ADDED  
+
+Use web service for naming them .   
+http://chir.ag/projects/name-that-color/  
+Sample: `<color name="blueBayoux">#465E70</color>` 
+ 
+For transparent, Add the percentage after name.  
+Sample: `<color name="blueBayoux80">#465E70</color>` 
 
 ### 2.5.3 Attributes ordering
 1. View Id
