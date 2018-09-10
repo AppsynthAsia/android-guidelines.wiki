@@ -650,7 +650,7 @@ http://chir.ag/projects/name-that-color/
 Sample: `<color name="blueBayoux">#465E70</color>` 
  
 For transparent, Add the percentage after name.  
-Sample: `<color name="blueBayoux80">#465E70</color>` 
+Sample: `<color name="blueBayoux80">#CC465E70</color>` 
 
 ### 2.5.3 Attributes ordering
 1. View Id
